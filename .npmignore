@@ -1,0 +1,7 @@
+src/
+tsconfig.json
+*.tsbuildinfo
+.env
+.DS_Store
+*.log
+
